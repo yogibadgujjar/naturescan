@@ -1,0 +1,6 @@
+{
+  "name": "NatureScan",
+  "description": "Identify animals and fruits in your photos using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
